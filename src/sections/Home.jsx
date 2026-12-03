@@ -36,7 +36,7 @@ const Home = () => {
           <p className="home-intro">
             I am a graduate student from UC San Diego, majoring in Data science. 
             I received my B.S. degree from Sun Yat-sen University.
-            I am passionate about <strong>machine learning</strong>, <strong>game development</strong>, and <strong>computer graphics</strong>.
+            I am passionate about <strong>machine learning</strong>, <strong>AI agents</strong> and <strong>game development</strong>.
           </p>
         </div>
       </div>
