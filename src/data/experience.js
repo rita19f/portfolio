@@ -6,9 +6,9 @@ export const EXPERIENCE = [
     start: '2026-06',
     end: '2026-09',
     bullets: [
-      'Built the Cowork agent for the Physical AI platform, automating the robot-learning lifecycle from teleoperation data collection through annotation, training, and policy evaluation; engineered per-step context management for long-horizon workflows by dynamically loading relevant schemas from 70+ tools.',
-      'Built an agent evaluation harness with 200+ state-conditioned tasks and a human-calibrated LLM judge, scoring retrieval, planning, and tool-call correctness at the trajectory level; used the resulting failure taxonomy to prioritize fixes across agent releases.',
-      'Post-trained a Qwen-based agent planner with SFT and DPO on corrected examples and preference pairs mined from agent evaluation failures, improving tool-selection accuracy from 57% to 82%.',
+      'Built the Cowork agent for an enterprise Physical AI platform, translating natural-language requests into executable workflows for data collection, model training, and evaluation.',
+      'Fine-tuned Qwen using SFT and DPO on curated agent execution trajectories, improving tool-use accuracy and multi-step task execution and achieving a 28% increase in task success rate.',
+      'Built an agent evaluation framework with 200+ tasks, combining deterministic checks and a human-calibrated LLM judge to evaluate execution trajectories, identify failure patterns, and benchmark LLMs.',
     ],
   },
   {
@@ -29,7 +29,7 @@ export const EXPERIENCE = [
     start: '2023-08',
     end: '2024-09',
     bullets: [
-      'Designed the algorithmic logic for runtime entity interactions, defining configurable thresholds and priority rules to ensure consistent collision feedback in congested scenarios.',
+      'Led the design of a friend recommender system using social-graph features, validated an 8% friend-acceptance rate increase via A/B testing.',
       'Optimized character rendering by designing novel, procedural LOD tiers that required zero new art assets, increasing on-screen character capacity by 150% while maintaining a stable 60 FPS.',
       'Coordinated weekly with external partners including Nintendo and The Pokémon Company to align product requirements and ensure consistency with global brand standards.',        
     ],
